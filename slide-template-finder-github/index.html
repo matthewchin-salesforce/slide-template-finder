@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slide Template Finder</title>
+    <!-- Privacy-friendly analytics by Plausible -->
+    <script async src="https://plausible.io/js/pa-Gpo96oWfupEost9r1tpgu.js"></script>
+    <script>
+      window.plausible =
+        window.plausible ||
+        function () {
+          (plausible.q = plausible.q || []).push(arguments);
+        };
+      plausible.init =
+        plausible.init ||
+        function (i) {
+          plausible.o = i || {};
+        };
+      plausible.init();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1><span>Find the right slide</span><span>template fast</span></h1>
+      </div>
+      <img class="salesforce-logo" src="./assets/salesforce-logo.png" alt="Salesforce" />
+      <div class="sparkles" aria-hidden="true">
+        <img class="sparkle sparkle-large" src="./assets/sparkle-star.png" alt="" />
+        <img class="sparkle sparkle-medium" src="./assets/sparkle-star.png" alt="" />
+        <img class="sparkle sparkle-small" src="./assets/sparkle-star.png" alt="" />
+      </div>
+    </header>
+
+    <section class="search-panel" aria-label="Template search">
+      <div class="search-card">
+        <label class="search-label" for="searchInput">What slide are you looking for?</label>
+        <div class="search-wrap">
+          <span aria-hidden="true">&#8981;</span>
+          <input id="searchInput" type="search" placeholder="Try: customer story, KPI metrics, roadmap timeline..." autocomplete="off" />
+        </div>
+        <p class="template-note"><strong>⚠️ Please Note:</strong> Slides here may be from an older template. Copy and paste the contents into your current deck to match today's look and feel.</p>
+        <div class="suggestions" id="suggestions" aria-label="Search examples"></div>
+      </div>
+    </section>
+
+    <main class="app-shell">
+      <aside class="filters" aria-label="Template filters">
+        <section class="trending-section" aria-labelledby="trendingTitle">
+          <h2 id="trendingTitle">Trending 🔥</h2>
+          <div class="trending-list" id="trendingTemplates"></div>
+        </section>
+
+        <section>
+          <h2>Intent</h2>
+          <div class="chip-group" id="intentFilters"></div>
+        </section>
+
+        <section>
+          <h2>Format</h2>
+          <div class="chip-group" id="formatFilters"></div>
+        </section>
+
+        <section>
+          <h2>Audience</h2>
+          <div class="chip-group" id="audienceFilters"></div>
+        </section>
+      </aside>
+
+      <section class="results" aria-live="polite">
+        <div class="results-header">
+          <div>
+            <h2 id="resultsTitle">Recommended templates</h2>
+          </div>
+          <select id="sortSelect" aria-label="Sort templates">
+            <option value="relevance">Sort by relevance</option>
+            <option value="name">Sort by name</option>
+            <option value="complexity">Sort by simplest</option>
+          </select>
+        </div>
+
+        <div class="template-grid" id="templateGrid"></div>
+        <button class="load-more" id="loadMoreButton" type="button" hidden>
+          <span>Load more</span>
+          <span aria-hidden="true">&#8595;</span>
+        </button>
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No templates found</h3>
+          <p>Try a broader phrase like &quot;process&quot;, &quot;comparison&quot;, or &quot;exec update&quot;.</p>
+        </div>
+      </section>
+
+      <aside class="detail-panel" aria-label="Selected template">
+        <p class="eyebrow">Selected</p>
+        <div id="detailContent"></div>
+      </aside>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
